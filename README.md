@@ -1,9 +1,19 @@
-## Hi there 👋 I'm Moore-Min.
-- 🔭 I’m currently working on research and projects at **Southeast University**.
-- 🌱 I’m currently learning core courses of Information Engineering, as well as conducting research project courses including FPGA-oriented embedded technologies, beamforming research for RIS systems in 6G communications, and structured light 3D measurement.
-- 👯 I’m looking to collaborate with people who are interested and skilled in the above fields, as well as those engaged in related work or research.
-- 🤔 I’m looking for help with exploring and solving challenges in the above research and technical fields.
-- 💬 Ask me about the professional fields mentioned above — I’m still learning so I may have many gaps. You can also talk to me about philosophy and history, which I’m very interested in.
-- 📫 How to reach me: Feel free to contact me directly on GitHub.
-- 😄 Pronouns: He / Him / His
-- ⚡ Fun fact: According to historical records, Confucius was nearly 1.9 meters tall, a tall and sturdy man.
+[![Zheng Mingmou · Moore-Min — AI infrastructure and efficient inference](./banner.svg)](https://moore-min.github.io/)
+
+I’m a third-year Information Engineering student. I’m currently working on research and projects at **Southeast University.**
+
+**How much of a long context can a model skip and still find what matters?** I’m studying KV cache compression and sparse attention in DeepSeek-V4.1-Flash, with a particular interest in how inference kernels move data on Ascend NPUs.
+
+[Explore my portfolio](https://moore-min.github.io/) · [Try the Top-K index reuse experiment →](https://moore-min.github.io/#lab)
+
+I previously worked on beamforming for reconfigurable intelligent surfaces (RIS) in 6G communications and FPGA-based embedded systems.
+
+### What I’m exploring
+
+- **AI infrastructure** · Memory traffic, operator development and reproducible inference benchmarks.
+- **Foundation models** · How architectural choices play out across training, inference and deployment.
+- **AI agents** · How to manage context across multiple rounds of tool use.
+- **Embodied AI** · Which visual observations an agent should remember when time and memory are limited.
+
+I’d love to compare experiments with others working on long-context inference or Ascend kernels.
+
