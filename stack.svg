@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 232" width="800" height="232" role="img" aria-label="Code, AI systems and hardware">
+<title>Code, AI systems and hardware</title>
+<rect width="800" height="232" rx="10" fill="#0d1521"/>
+<g font-family="Arial, sans-serif" font-size="22" fill="#e9f0ff">
+<text x="23" y="54" fill="#82f6d3" font-size="20">Code &amp; tools</text>
+ <g transform="translate(201 18)">
+ <rect width="181" height="56" rx="9" fill="#142131" stroke="#28394f"/>
+ <g transform="translate(15 13) scale(1.25)" fill="none" stroke="#82f6d3" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 16v-3q0-3 3-3h9v-5H9v2M19 8v3q0 3-3 3H7v5h8v-2"/><circle cx="13" cy="7.5" r=".45"/><circle cx="11" cy="16.5" r=".45"/></g>
+ <text x="58" y="36">Python</text></g>
+ <g transform="translate(396 18)">
+ <rect width="181" height="56" rx="9" fill="#142131" stroke="#28394f"/>
+ <g transform="translate(15 13) scale(1.25)" fill="none" stroke="#82f6d3" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M11 6a7 7 0 1 0 0 12M12 12h4m-2-2v4m4-2h4m-2-2v4"/></g>
+ <text x="58" y="36">C++</text></g>
+ <g transform="translate(591 18)">
+ <rect width="181" height="56" rx="9" fill="#142131" stroke="#28394f"/>
+ <g transform="translate(15 13) scale(1.25)" fill="none" stroke="#82f6d3" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M6 6v12m0-4q12 0 12-7"/><circle cx="6" cy="4" r="2"/><circle cx="6" cy="20" r="2"/><circle cx="18" cy="5" r="2"/></g>
+ <text x="58" y="36">Git</text></g>
+<text x="23" y="124" fill="#9daeff" font-size="20">AI systems</text>
+ <g transform="translate(201 88)">
+ <rect width="181" height="56" rx="9" fill="#142131" stroke="#28394f"/>
+ <g transform="translate(15 13) scale(1.25)" fill="none" stroke="#9daeff" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2 5 9a9 9 0 1 0 14 1l-1-1"/><circle cx="16.5" cy="5.5" r="1.1"/></g>
+ <text x="58" y="36">PyTorch</text></g>
+ <g transform="translate(396 88)">
+ <rect width="181" height="56" rx="9" fill="#142131" stroke="#28394f"/>
+ <g transform="translate(15 13) scale(1.25)" fill="none" stroke="#9daeff" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M2 19 12 3l10 16H2Zm6 0 4-7 4 7"/></g>
+ <text x="58" y="36">Ascend C</text></g>
+ <g transform="translate(591 88)">
+ <rect width="181" height="56" rx="9" fill="#142131" stroke="#28394f"/>
+ <g transform="translate(15 13) scale(1.25)" fill="none" stroke="#9daeff" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="m2 7 10-5 10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></g>
+ <text x="58" y="36">CANN</text></g>
+<text x="23" y="194" fill="#81c8ff" font-size="20">Hardware &amp; RF</text>
+ <g transform="translate(201 158)">
+ <rect width="181" height="56" rx="9" fill="#142131" stroke="#28394f"/>
+ <g transform="translate(15 13) scale(1.25)" fill="none" stroke="#81c8ff" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3M9 9h6v6H9Z"/></g>
+ <text x="58" y="36">FPGA</text></g>
+ <g transform="translate(396 158)">
+ <rect width="181" height="56" rx="9" fill="#142131" stroke="#28394f"/>
+ <g transform="translate(15 13) scale(1.25)" fill="none" stroke="#81c8ff" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 3h18v18H3ZM9 3v18M15 3v18M3 9h18M3 15h18"/></g>
+ <text x="58" y="36">RIS</text></g>
+ <g transform="translate(591 158)">
+ <rect width="181" height="56" rx="9" fill="#142131" stroke="#28394f"/>
+ <g transform="translate(15 13) scale(1.25)" fill="none" stroke="#81c8ff" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M4 5a11 11 0 0 0 0 14M20 5a11 11 0 0 1 0 14M7 8a6 6 0 0 0 0 8M17 8a6 6 0 0 1 0 8M12 13v8"/><circle cx="12" cy="11" r="2"/></g>
+ <text x="58" y="36">6G</text></g>
+</g>
+</svg>

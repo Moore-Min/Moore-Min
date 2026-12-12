@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 60" width="800" height="60" role="img" aria-label="Exploring AI infrastructure / Studying sparse attention / How small can the KV cache get?">
+<title>Exploring AI infrastructure / Studying sparse attention / How small can the KV cache get?</title>
+<rect width="800" height="60" rx="10" fill="#0d1521"/>
+<style>
+text{font:24px Consolas,monospace}
+.line{animation:show 15s step-end infinite}
+.l1{animation-delay:5s}.l2{animation-delay:10s}
+.wipe{visibility:visible;animation-duration:15s;animation-iteration-count:infinite}
+.l0 .wipe{animation-name:type0;animation-delay:0s}
+@keyframes type0{0%,32%,100%{transform:translateX(0)}14%,27%{transform:translateX(394.5px)}}
+.l1 .wipe{animation-name:type1;animation-delay:5s}
+@keyframes type1{0%,32%,100%{transform:translateX(0)}14%,27%{transform:translateX(365.5px)}}
+.l2 .wipe{animation-name:type2;animation-delay:10s}
+@keyframes type2{0%,32%,100%{transform:translateX(0)}14%,27%{transform:translateX(452.5px)}}
+@keyframes show{0%{opacity:1}33.333%,100%{opacity:0}}
+@keyframes blink{50%{opacity:0}}
+.cursor{animation:blink 1s step-end infinite}
+@media (prefers-reduced-motion:reduce){.line,.wipe,.cursor{animation:none}.wipe{display:none}}
+</style>
+<text x="24" y="40" fill="#82f6d3">&gt;_</text>
+<g class="line l0" opacity="1">
+  <text x="68" y="40" textLength="391.5" lengthAdjust="spacingAndGlyphs" fill="#e5edff">Exploring AI infrastructure</text>
+  <g class="wipe" visibility="hidden" style="animation-timing-function:steps(27,end)">
+    <rect x="68" width="730" height="60" fill="#0d1521"/><rect class="cursor" x="68" y="18" width="3" height="27" fill="#82f6d3"/>
+  </g>
+</g>
+<g class="line l1" opacity="0">
+  <text x="68" y="40" textLength="362.5" lengthAdjust="spacingAndGlyphs" fill="#e5edff">Studying sparse attention</text>
+  <g class="wipe" visibility="hidden" style="animation-timing-function:steps(25,end)">
+    <rect x="68" width="730" height="60" fill="#0d1521"/><rect class="cursor" x="68" y="18" width="3" height="27" fill="#82f6d3"/>
+  </g>
+</g>
+<g class="line l2" opacity="0">
+  <text x="68" y="40" textLength="449.5" lengthAdjust="spacingAndGlyphs" fill="#e5edff">How small can the KV cache get?</text>
+  <g class="wipe" visibility="hidden" style="animation-timing-function:steps(31,end)">
+    <rect x="68" width="730" height="60" fill="#0d1521"/><rect class="cursor" x="68" y="18" width="3" height="27" fill="#82f6d3"/>
+  </g>
+</g>
+<g fill="#818ff4"><circle cx="726" cy="30" r="4"/><circle cx="746" cy="30" r="4"/><circle cx="766" cy="30" r="4" fill="#82f6d3"/></g>
+</svg>
