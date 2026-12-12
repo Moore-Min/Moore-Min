@@ -1,0 +1,66 @@
+name: Contribution snake
+on:
+  schedule:
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+
+permissions: {}
+concurrency: profile-snake
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: Render light and dark calendars
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#4356cc&color_dots=#edf1f6,#a2ede0,#4acbb5,#148c84,#0b5357
+            dist/snake-dark.svg?palette=github-dark&color_snake=#a3adff&color_dots=#182333,#154951,#207e80,#44c7ba,#82f6d3
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: calendars
+          path: dist/*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          name: calendars
+          path: dist
+      - name: Publish only the two SVGs on the output branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for file in dist/snake.svg dist/snake-dark.svg; do
+            test -s "$file" && grep -q '<svg' "$file" || exit 1
+            if grep -Eiq '<script|<foreignObject|javascript:|onload=' "$file"; then exit 1; fi
+          done
+          gh auth setup-git
+          git init -b output publish
+          cd publish
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          if [[ -n "$(git ls-remote --heads origin refs/heads/output)" ]]; then
+            git fetch --depth=1 origin output
+            git checkout -B output FETCH_HEAD
+          fi
+          cp ../dist/snake.svg ../dist/snake-dark.svg .
+          git add -- snake.svg snake-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh contribution calendars'
+          git push origin HEAD:refs/heads/output
+
